@@ -1,0 +1,10 @@
+# 组件依赖（05-固件方案.md 2.2 节）：只用官方组件 + 两个成熟第三方组件。
+# 首次 idf.py build 时组件管理器会联网拉取到 managed_components/ 并生成
+# dependencies.lock（建议把 lock 文件一并提交，锁定版本可复现构建）。
+dependencies:
+  idf: ">=5.3"
+  espressif/esp_websocket_client: "^1.2"   # 云端长连接（wss://<server>/v1/device）
+  espressif/led_strip: "^2.5"              # WS2812B（RMT 驱动）
+  # 若所用 IDF 未内置 ST7789 面板驱动（esp_lcd_new_panel_st7789 找不到），
+  # 取消下一行注释再重新 build：
+  # espressif/esp_lcd_st7789: "*"

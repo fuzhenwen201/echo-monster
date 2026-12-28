@@ -1,0 +1,21 @@
+# 回声小怪兽 sdkconfig.defaults —— 照 05-固件方案.md 2.3 节，勿随意增删。
+# 仓库只提交本文件，不提交 idf.py 生成的 sdkconfig。
+CONFIG_IDF_TARGET="esp32s3"
+# PSRAM：N8R8 为 Octal 8MB，必须开，否则帧缓冲/音频缓冲无处放
+CONFIG_SPIRAM=y
+CONFIG_SPIRAM_MODE_OCT=y
+CONFIG_SPIRAM_SPEED_80M=y
+CONFIG_SPIRAM_USE_MALLOC=y
+CONFIG_SPIRAM_MALLOC_ALWAYSINTERNAL=16384
+# Flash 8MB + 双 OTA 分区
+CONFIG_ESPTOOLPY_FLASHSIZE_8MB=y
+CONFIG_PARTITION_TABLE_CUSTOM=y
+CONFIG_PARTITION_TABLE_CUSTOM_FILENAME="partitions.csv"
+# 任务与栈：音频/网络任务栈大，主任务栈调大
+CONFIG_ESP_MAIN_TASK_STACK_SIZE=8192
+# WiFi 省电与发射功率（配合 IP5306 防休眠，见方案第 11 节）
+CONFIG_ESP_WIFI_STA_DISCONNECTED_PM_ENABLE=n  # 5.3 符号名带 D（原拼写未知符号，真编译警告修复 2026-12-27）
+# 日志默认 Info，量产改 Warning
+CONFIG_LOG_DEFAULT_LEVEL_INFO=y
+# USB Serial/JTAG 控制台（原生 USB 调试）
+CONFIG_ESP_CONSOLE_USB_SERIAL_JTAG=y
