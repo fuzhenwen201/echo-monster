@@ -1,0 +1,312 @@
+{
+  "author": "echo-monster",
+  "connections": [
+    [
+      "esp:38",
+      "servoL:PWM",
+      "orange",
+      []
+    ],
+    [
+      "esp:39",
+      "servoR:PWM",
+      "orange",
+      []
+    ],
+    [
+      "esp:5V",
+      "servoL:V+",
+      "red",
+      []
+    ],
+    [
+      "esp:5V",
+      "servoR:V+",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "servoL:GND",
+      "black",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "servoR:GND",
+      "black",
+      []
+    ],
+    [
+      "esp:21",
+      "led1:DIN",
+      "green",
+      []
+    ],
+    [
+      "led1:DOUT",
+      "led2:DIN",
+      "green",
+      []
+    ],
+    [
+      "led2:DOUT",
+      "led3:DIN",
+      "green",
+      []
+    ],
+    [
+      "led3:DOUT",
+      "led4:DIN",
+      "green",
+      []
+    ],
+    [
+      "esp:5V",
+      "led1:VDD",
+      "red",
+      []
+    ],
+    [
+      "esp:5V",
+      "led2:VDD",
+      "red",
+      []
+    ],
+    [
+      "esp:5V",
+      "led3:VDD",
+      "red",
+      []
+    ],
+    [
+      "esp:5V",
+      "led4:VDD",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "led1:VSS",
+      "black",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "led2:VSS",
+      "black",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "led3:VSS",
+      "black",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "led4:VSS",
+      "black",
+      []
+    ],
+    [
+      "esp:16",
+      "touchBtn:1.l",
+      "yellow",
+      []
+    ],
+    [
+      "esp:3V3.1",
+      "touchBtn:2.l",
+      "red",
+      []
+    ],
+    [
+      "esp:16",
+      "touchPulldown:1",
+      "yellow",
+      []
+    ],
+    [
+      "touchPulldown:2",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "esp:2",
+      "statusLedR:1",
+      "blue",
+      []
+    ],
+    [
+      "statusLedR:2",
+      "statusLed:A",
+      "blue",
+      []
+    ],
+    [
+      "statusLed:C",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "esp:12",
+      "lcd:SCK",
+      "purple",
+      []
+    ],
+    [
+      "esp:11",
+      "lcd:MOSI",
+      "purple",
+      []
+    ],
+    [
+      "esp:10",
+      "lcd:CS",
+      "purple",
+      []
+    ],
+    [
+      "esp:13",
+      "lcd:D/C",
+      "purple",
+      []
+    ],
+    [
+      "esp:14",
+      "lcd:RST",
+      "purple",
+      []
+    ],
+    [
+      "esp:3V3.1",
+      "lcd:VCC",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "lcd:GND",
+      "black",
+      []
+    ],
+    [
+      "esp:3V3.1",
+      "lcd:LED",
+      "red",
+      []
+    ],
+    [
+      "esp:TX",
+      "$serialMonitor:RX",
+      "",
+      []
+    ],
+    [
+      "esp:RX",
+      "$serialMonitor:TX",
+      "",
+      []
+    ]
+  ],
+  "dependencies": {},
+  "editor": "wokwi",
+  "parts": [
+    {
+      "attrs": {},
+      "id": "esp",
+      "left": 0,
+      "top": 0,
+      "type": "board-esp32-s3-devkitc-1"
+    },
+    {
+      "attrs": {},
+      "id": "servoL",
+      "left": 420,
+      "top": -120,
+      "type": "wokwi-servo"
+    },
+    {
+      "attrs": {},
+      "id": "servoR",
+      "left": 420,
+      "top": 40,
+      "type": "wokwi-servo"
+    },
+    {
+      "attrs": {},
+      "id": "led1",
+      "left": 420,
+      "top": 220,
+      "type": "wokwi-neopixel"
+    },
+    {
+      "attrs": {},
+      "id": "led2",
+      "left": 480,
+      "top": 220,
+      "type": "wokwi-neopixel"
+    },
+    {
+      "attrs": {},
+      "id": "led3",
+      "left": 540,
+      "top": 220,
+      "type": "wokwi-neopixel"
+    },
+    {
+      "attrs": {},
+      "id": "led4",
+      "left": 600,
+      "top": 220,
+      "type": "wokwi-neopixel"
+    },
+    {
+      "attrs": {
+        "color": "green"
+      },
+      "id": "touchBtn",
+      "left": 420,
+      "top": 320,
+      "type": "wokwi-pushbutton"
+    },
+    {
+      "attrs": {
+        "value": "10000"
+      },
+      "id": "touchPulldown",
+      "left": 420,
+      "top": 380,
+      "type": "wokwi-resistor"
+    },
+    {
+      "attrs": {
+        "color": "blue"
+      },
+      "id": "statusLed",
+      "left": 540,
+      "top": 320,
+      "type": "wokwi-led"
+    },
+    {
+      "attrs": {
+        "value": "1000"
+      },
+      "id": "statusLedR",
+      "left": 540,
+      "top": 380,
+      "type": "wokwi-resistor"
+    },
+    {
+      "attrs": {},
+      "id": "lcd",
+      "left": -420,
+      "top": -40,
+      "type": "wokwi-ili9341"
+    }
+  ],
+  "version": 1
+}

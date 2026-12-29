@@ -1,0 +1,9 @@
+# Wokwi VS Code 插件配置
+# 使用前先在 09-固件代码/ 下构建固件：
+#   idf.py set-target esp32s3 && idf.py build
+# 然后把本目录的 diagram.json 与 wokwi.toml 复制到 09-固件代码/ 根目录
+# （或按你的实际路径改下面两行），再用 VS Code 打开 diagram.json 运行仿真。
+[wokwi]
+version = 1
+firmware = 'build/echo_monster.bin'
+elf = 'build/echo_monster.elf'
